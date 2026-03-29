@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Partner with Emma Mattress | Influencer Programme</title>
+  <meta name="description" content="Join Emma Mattress's influencer programme and help people across Spain & Portugal sleep better. Great commissions, free products, and a brand people love." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy: #1a2544;
+      --gold: #c8a96e;
+      --gold-light: #e8d4a8;
+      --cream: #faf8f4;
+      --white: #ffffff;
+      --grey-light: #f5f3ef;
+      --grey-mid: #e8e4de;
+      --text-dark: #1a1a1a;
+      --text-mid: #4a4a4a;
+      --text-light: #7a7a7a;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--text-dark);
+      background: var(--white);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* NAV */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0;
+      background: rgba(255,255,255,0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--grey-mid);
+      z-index: 100;
+      padding: 0 2rem;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 64px;
+    }
+    .nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+    .nav-logo-mark {
+      width: 36px; height: 36px;
+      background: var(--navy);
+      border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      color: var(--gold);
+      font-weight: 800;
+      font-size: 16px;
+      letter-spacing: -0.5px;
+    }
+    .nav-logo-text { font-weight: 700; font-size: 18px; color: var(--navy); letter-spacing: -0.3px; }
+    .nav-cta {
+      background: var(--navy); color: var(--white);
+      padding: 10px 22px; border-radius: 8px;
+      font-weight: 600; font-size: 14px;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+    .nav-cta:hover { background: #2a3654; }
+
+    /* HERO */
+    .hero {
+      min-height: 100vh;
+      background: linear-gradient(145deg, var(--navy) 0%, #2a3654 40%, #1e3a5f 100%);
+      display: flex; align-items: center;
+      padding: 120px 2rem 80px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Ccircle cx='30' cy='30' r='2'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+    .hero-inner {
+      max-width: 1100px; margin: 0 auto; width: 100%;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center;
+    }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(200, 169, 110, 0.15);
+      border: 1px solid rgba(200, 169, 110, 0.3);
+      color: var(--gold-light);
+      padding: 6px 14px; border-radius: 100px;
+      font-size: 13px; font-weight: 500;
+      margin-bottom: 24px;
+    }
+    .hero-badge-dot { width: 6px; height: 6px; background: var(--gold); border-radius: 50%; }
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.4rem, 5vw, 3.6rem);
+      color: var(--white);
+      line-height: 1.15;
+      margin-bottom: 24px;
+    }
+    .hero h1 em { color: var(--gold); font-style: italic; }
+    .hero p {
+      color: rgba(255,255,255,0.75);
+      font-size: 1.125rem;
+      line-height: 1.7;
+      margin-bottom: 40px;
+    }
+    .hero-ctas { display: flex; gap: 16px; flex-wrap: wrap; }
+    .btn-primary {
+      background: var(--gold);
+      color: var(--navy);
+      padding: 16px 32px;
+      border-radius: 10px;
+      font-weight: 700; font-size: 16px;
+      text-decoration: none;
+      transition: all 0.2s;
+      display: inline-block;
+    }
+    .btn-primary:hover { background: var(--gold-light); transform: translateY(-1px); }
+    .btn-secondary {
+      background: rgba(255,255,255,0.1);
+      color: var(--white);
+      border: 1px solid rgba(255,255,255,0.25);
+      padding: 16px 32px;
+      border-radius: 10px;
+      font-weight: 600; font-size: 16px;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .btn-secondary:hover { background: rgba(255,255,255,0.15); }
+    .hero-visual {
+      display: grid; gap: 16px;
+    }
+    .hero-stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .hero-stat {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 16px; padding: 24px;
+    }
+    .hero-stat-num {
+      font-size: 2rem; font-weight: 800;
+      color: var(--gold);
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+    .hero-stat-label { color: rgba(255,255,255,0.65); font-size: 13px; }
+    .hero-award {
+      background: rgba(200, 169, 110, 0.1);
+      border: 1px solid rgba(200, 169, 110, 0.25);
+      border-radius: 16px; padding: 20px 24px;
+      display: flex; align-items: center; gap: 16px;
+    }
+    .hero-award-icon { font-size: 2rem; }
+    .hero-award-text { color: rgba(255,255,255,0.8); font-size: 14px; }
+    .hero-award-text strong { color: var(--gold-light); }
+
+    /* SECTION SHARED */
+    section { padding: 100px 2rem; }
+    .section-inner { max-width: 1100px; margin: 0 auto; }
+    .section-label {
+      text-transform: uppercase; letter-spacing: 2px;
+      font-size: 12px; font-weight: 600;
+      color: var(--gold);
+      margin-bottom: 16px;
+    }
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      line-height: 1.2;
+      color: var(--navy);
+      margin-bottom: 20px;
+    }
+    .section-sub {
+      font-size: 1.1rem;
+      color: var(--text-mid);
+      max-width: 600px;
+      line-height: 1.7;
+    }
+
+    /* WHY EMMA */
+    .why { background: var(--cream); }
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+      margin-top: 60px;
+    }
+    .why-card {
+      background: var(--white);
+      border-radius: 20px;
+      padding: 36px 30px;
+      border: 1px solid var(--grey-mid);
+      transition: all 0.3s;
+    }
+    .why-card:hover { transform: translateY(-4px); box-shadow: 0 20px 60px rgba(26,37,68,0.1); }
+    .why-icon {
+      width: 52px; height: 52px;
+      background: linear-gradient(135deg, var(--navy), #2a3654);
+      border-radius: 14px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 24px;
+      margin-bottom: 24px;
+    }
+    .why-card h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: 12px; color: var(--navy); }
+    .why-card p { color: var(--text-mid); font-size: 0.95rem; line-height: 1.65; }
+
+    /* PERKS */
+    .perks-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      margin-top: 60px;
+    }
+    .perk {
+      display: flex; align-items: flex-start; gap: 20px;
+      background: var(--grey-light);
+      border-radius: 16px;
+      padding: 28px;
+    }
+    .perk-icon {
+      width: 44px; height: 44px;
+      background: var(--gold);
+      border-radius: 12px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 20px;
+      flex-shrink: 0;
+    }
+    .perk h4 { font-size: 1rem; font-weight: 700; margin-bottom: 6px; color: var(--navy); }
+    .perk p { font-size: 0.9rem; color: var(--text-mid); line-height: 1.6; }
+
+    /* INFLUENCERS */
+    .influencers { background: var(--navy); }
+    .influencers .section-title { color: var(--white); }
+    .influencers .section-label { color: var(--gold); }
+    .influencers .section-sub { color: rgba(255,255,255,0.65); }
+    .influencer-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      margin-top: 60px;
+    }
+    .influencer-card {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 20px; padding: 28px;
+      transition: all 0.3s;
+    }
+    .influencer-card:hover {
+      background: rgba(255,255,255,0.1);
+      transform: translateY(-2px);
+    }
+    .inf-header { display: flex; align-items: center; gap: 16px; margin-bottom: 16px; }
+    .inf-avatar {
+      width: 52px; height: 52px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      display: flex; align-items: center; justify-content: center;
+      font-size: 22px;
+      font-weight: 700; color: var(--navy);
+      flex-shrink: 0;
+    }
+    .inf-name { font-weight: 700; font-size: 1rem; color: var(--white); }
+    .inf-handle { font-size: 13px; color: var(--gold); }
+    .inf-meta { display: flex; gap: 20px; margin-bottom: 14px; }
+    .inf-stat { font-size: 12px; color: rgba(255,255,255,0.5); }
+    .inf-stat strong { color: rgba(255,255,255,0.85); font-size: 14px; display: block; margin-bottom: 2px; }
+    .inf-desc { font-size: 0.875rem; color: rgba(255,255,255,0.6); line-height: 1.6; }
+    .inf-tag {
+      display: inline-block;
+      background: rgba(200,169,110,0.15);
+      color: var(--gold-light);
+      border: 1px solid rgba(200,169,110,0.25);
+      padding: 3px 10px; border-radius: 100px;
+      font-size: 11px; font-weight: 500;
+      margin-bottom: 12px;
+    }
+
+    /* HOW IT WORKS */
+    .how { background: var(--cream); }
+    .steps {
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      gap: 0;
+      margin-top: 60px;
+      position: relative;
+    }
+    .steps::before {
+      content: '';
+      position: absolute;
+      top: 40px; left: 10%; right: 10%;
+      height: 2px;
+      background: linear-gradient(90deg, var(--gold), transparent);
+      background: repeating-linear-gradient(90deg, var(--gold) 0, var(--gold) 60px, transparent 60px, transparent 80px);
+    }
+    .step { text-align: center; padding: 0 24px; }
+    .step-num {
+      width: 80px; height: 80px;
+      background: var(--navy);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.5rem; font-weight: 800;
+      color: var(--gold);
+      margin: 0 auto 24px;
+      position: relative; z-index: 1;
+      border: 4px solid var(--cream);
+    }
+    .step h4 { font-size: 1rem; font-weight: 700; margin-bottom: 10px; color: var(--navy); }
+    .step p { font-size: 0.875rem; color: var(--text-mid); line-height: 1.6; }
+
+    /* TESTIMONIAL */
+    .testimonial {
+      background: linear-gradient(135deg, var(--gold) 0%, #b8943e 100%);
+      padding: 80px 2rem;
+    }
+    .testimonial-inner {
+      max-width: 800px; margin: 0 auto; text-align: center;
+    }
+    .testimonial blockquote {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.4rem, 3vw, 2rem);
+      font-style: italic;
+      color: var(--navy);
+      line-height: 1.5;
+      margin-bottom: 32px;
+    }
+    .testimonial cite { font-weight: 600; color: var(--navy); opacity: 0.75; font-style: normal; }
+
+    /* CTA */
+    .cta-section { background: var(--navy); padding: 100px 2rem; text-align: center; }
+    .cta-section h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 5vw, 3rem);
+      color: var(--white);
+      margin-bottom: 20px;
+    }
+    .cta-section p { color: rgba(255,255,255,0.7); font-size: 1.1rem; max-width: 520px; margin: 0 auto 40px; }
+
+    /* FORM */
+    .form-wrap {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 24px;
+      padding: 48px;
+      max-width: 560px; margin: 0 auto;
+    }
+    .form-group { margin-bottom: 20px; }
+    .form-group label { display: block; font-size: 13px; font-weight: 600; color: rgba(255,255,255,0.7); margin-bottom: 8px; }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 10px;
+      padding: 14px 16px;
+      color: var(--white);
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .form-group input::placeholder,
+    .form-group textarea::placeholder { color: rgba(255,255,255,0.3); }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus { border-color: var(--gold); }
+    .form-group select option { background: var(--navy); color: var(--white); }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .form-submit {
+      width: 100%;
+      background: var(--gold);
+      color: var(--navy);
+      border: none;
+      padding: 16px;
+      border-radius: 10px;
+      font-weight: 700; font-size: 16px;
+      cursor: pointer;
+      transition: all 0.2s;
+      margin-top: 8px;
+    }
+    .form-submit:hover { background: var(--gold-light); transform: translateY(-1px); }
+
+    /* FOOTER */
+    footer {
+      background: #111827;
+      padding: 40px 2rem;
+      text-align: center;
+    }
+    .footer-logo { font-weight: 800; font-size: 18px; color: var(--white); margin-bottom: 12px; letter-spacing: -0.5px; }
+    footer p { color: rgba(255,255,255,0.4); font-size: 13px; }
+
+    /* RESPONSIVE */
+    @media (max-width: 900px) {
+      .hero-inner { grid-template-columns: 1fr; gap: 48px; }
+      .hero-visual { display: none; }
+      .why-grid { grid-template-columns: 1fr; }
+      .perks-grid { grid-template-columns: 1fr; }
+      .influencer-grid { grid-template-columns: 1fr; }
+      .steps { grid-template-columns: 1fr 1fr; row-gap: 48px; }
+      .steps::before { display: none; }
+    }
+    @media (max-width: 600px) {
+      nav { padding: 0 1rem; }
+      .nav-cta { display: none; }
+      .steps { grid-template-columns: 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+      .form-wrap { padding: 28px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">
+    <div class="nav-logo-mark">E</div>
+    <span class="nav-logo-text">Emma · Creators</span>
+  </a>
+  <a href="#apply" class="nav-cta">Apply Now</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="hero-badge-dot"></span>
+        Open to creators in Spain &amp; Portugal
+      </div>
+      <h1>
+        Create content.<br>
+        Help people sleep.<br>
+        <em>Get rewarded for it.</em>
+      </h1>
+      <p>
+        Emma is Europe's most awarded mattress brand — and we're looking for authentic creators in Spain and Portugal who want to grow their audience, earn real commissions, and make a genuine difference in people's lives.
+      </p>
+      <div class="hero-ctas">
+        <a href="#apply" class="btn-primary">Apply to partner →</a>
+        <a href="#why" class="btn-secondary">Learn more</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-stat-grid">
+        <div class="hero-stat">
+          <div class="hero-stat-num">€50+</div>
+          <div class="hero-stat-label">Commission per sale</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">30+</div>
+          <div class="hero-stat-label">Countries we ship to</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">28</div>
+          <div class="hero-stat-label">International awards</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">4.6★</div>
+          <div class="hero-stat-label">Average customer rating</div>
+        </div>
+      </div>
+      <div class="hero-award">
+        <div class="hero-award-icon">🏆</div>
+        <div class="hero-award-text">
+          <strong>Europe's #1 Mattress Brand</strong><br>
+          Multiple consumer awards across Spain, Portugal &amp; Germany
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY EMMA -->
+<section class="why" id="why">
+  <div class="section-inner">
+    <p class="section-label">Why Emma</p>
+    <h2 class="section-title">A brand your audience will actually trust</h2>
+    <p class="section-sub">We're not just another product to push. Emma is a brand people genuinely love — and that makes your job as a creator so much easier.</p>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon">🌟</div>
+        <h3>28+ international awards</h3>
+        <p>Emma has been tested and awarded by independent consumer organisations across Europe — giving your audience a third-party reason to trust the recommendation.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">💰</div>
+        <h3>Generous commissions</h3>
+        <p>Competitive per-sale commissions, paid reliably. The more your audience loves the product, the more you earn — it's that simple.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🛏️</div>
+        <h3>Free product to try & show</h3>
+        <p>We send you Emma products so you can share your honest experience. Authentic content converts better anyway — win-win.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">📈</div>
+        <h3>Long cookie window</h3>
+        <p>Sleep is a considered purchase. Our extended attribution window means you get credit even when someone buys days or weeks after clicking your link.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🤝</div>
+        <h3>Dedicated partner support</h3>
+        <p>A real human on our team, not a bot. We support your content creation with briefs, assets, and feedback so you can produce your best work.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🎨</div>
+        <h3>Creative freedom</h3>
+        <p>We don't script your content. You know your audience better than we do. We provide guidelines and you bring your own voice — that's what actually works.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PERKS -->
+<section id="perks">
+  <div class="section-inner">
+    <p class="section-label">Partner perks</p>
+    <h2 class="section-title">Everything you get as an Emma creator</h2>
+    <p class="section-sub">From free products to performance bonuses — here's what being part of the Emma family looks like.</p>
+    <div class="perks-grid">
+      <div class="perk">
+        <div class="perk-icon">🛏️</div>
+        <div>
+          <h4>Emma mattress &amp; sleep products</h4>
+          <p>Get the full Emma sleep experience delivered to you — mattress, pillow, duvet and more — so your reviews are always first-hand and genuine.</p>
+        </div>
+      </div>
+      <div class="perk">
+        <div class="perk-icon">💸</div>
+        <div>
+          <h4>Commission on every sale</h4>
+          <p>Earn a competitive commission for every customer who buys through your unique link. No cap. The more you share, the more you earn.</p>
+        </div>
+      </div>
+      <div class="perk">
+        <div class="perk-icon">🏷️</div>
+        <div>
+          <h4>Exclusive discount for your audience</h4>
+          <p>Give your followers a special Emma promo code — makes your content more valuable and helps you convert followers into buyers.</p>
+        </div>
+      </div>
+      <div class="perk">
+        <div class="perk-icon">📊</div>
+        <div>
+          <h4>Real-time dashboard</h4>
+          <p>Track your clicks, conversions and earnings in real time. No guessing games — just clear data so you can see what's working.</p>
+        </div>
+      </div>
+      <div class="perk">
+        <div class="perk-icon">🎁</div>
+        <div>
+          <h4>Performance bonuses</h4>
+          <p>Hit certain milestones and unlock additional bonuses — including gifting budgets for giveaways with your audience.</p>
+        </div>
+      </div>
+      <div class="perk">
+        <div class="perk-icon">📸</div>
+        <div>
+          <h4>Brand assets &amp; campaign briefs</h4>
+          <p>Access a library of professional imagery, campaign messaging, and seasonal content ideas to support your own creative process.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INFLUENCERS WE LOVE -->
+<section class="influencers" id="creators">
+  <div class="section-inner">
+    <p class="section-label">Who we work with</p>
+    <h2 class="section-title">Creators from Spain &amp; Portugal we admire</h2>
+    <p class="section-sub">These are the kinds of voices we love working with — authentic, engaged, and genuinely influential in their spaces.</p>
+    <div class="influencer-grid">
+
+      <div class="influencer-card">
+        <div class="inf-header">
+          <div class="inf-avatar">Q</div>
+          <div>
+            <div class="inf-name">Quim Fàbregas</div>
+            <div class="inf-handle">@quimfabregas · Spain</div>
+          </div>
+        </div>
+        <span class="inf-tag">Home &amp; Interior · Instagram</span>
+        <div class="inf-meta">
+          <div class="inf-stat"><strong>1M+</strong>Followers</div>
+          <div class="inf-stat"><strong>6.6%</strong>Growth/mo</div>
+        </div>
+        <p class="inf-desc">Spain's fastest-growing home and interior creator. Quim's aesthetic-driven content blends bedroom styling with aspirational living — a natural fit for sleep brands.</p>
+      </div>
+
+      <div class="influencer-card">
+        <div class="inf-header">
+          <div class="inf-avatar">M</div>
+          <div>
+            <div class="inf-name">María Fernández</div>
+            <div class="inf-handle">@marianordichouse · Spain</div>
+          </div>
+        </div>
+        <span class="inf-tag">Home &amp; Lifestyle · Instagram</span>
+        <div class="inf-meta">
+          <div class="inf-stat"><strong>1.7M+</strong>Followers</div>
+          <div class="inf-stat"><strong>3.4%</strong>Growth/mo</div>
+        </div>
+        <p class="inf-desc">HOGAR · LIFESTYLE — María's Nordic-inspired home content has a massive, loyal following across Spain who trust her interiors and home living recommendations completely.</p>
+      </div>
+
+      <div class="influencer-card">
+        <div class="inf-header">
+          <div class="inf-avatar">A</div>
+          <div>
+            <div class="inf-name">Alicia Martínez</div>
+            <div class="inf-handle">@aly_deco_home · Spain</div>
+          </div>
+        </div>
+        <span class="inf-tag">Home &amp; Décor · Instagram</span>
+        <div class="inf-meta">
+          <div class="inf-stat"><strong>2.1M+</strong>Followers</div>
+          <div class="inf-stat"><strong>2.0%</strong>Growth/mo</div>
+        </div>
+        <p class="inf-desc">HOGAR · LIMPIEZA · ORDEN — Alicia's highly practical home content resonates with Spanish audiences who want a better-organised, more beautiful home life.</p>
+      </div>
+
+      <div class="influencer-card">
+        <div class="inf-header">
+          <div class="inf-avatar">L</div>
+          <div>
+            <div class="inf-name">Lucía Lipperheide</div>
+            <div class="inf-handle">@homes.styles · Spain</div>
+          </div>
+        </div>
+        <span class="inf-tag">Deco · Lifestyle · Moda</span>
+        <div class="inf-meta">
+          <div class="inf-stat"><strong>1.3M+</strong>Followers</div>
+          <div class="inf-stat"><strong>2.8%</strong>Growth/mo</div>
+        </div>
+        <p class="inf-desc">Spanning décor, cleaning, lifestyle and fashion, Lucía has built one of Spain's most versatile home audiences — highly engaged and genuinely purchase-driven.</p>
+      </div>
+
+      <div class="influencer-card">
+        <div class="inf-header">
+          <div class="inf-avatar">A</div>
+          <div>
+            <div class="inf-name">André Chaíça</div>
+            <div class="inf-handle">@andrechaica · Portugal</div>
+          </div>
+        </div>
+        <span class="inf-tag">Luxury Lifestyle · Lisbon</span>
+        <div class="inf-meta">
+          <div class="inf-stat"><strong>85K+</strong>Followers</div>
+          <div class="inf-stat"><strong>High Eng.</strong>Rate</div>
+        </div>
+        <p class="inf-desc">Lisbon's go-to voice for luxury travel, food and lifestyle. His renovation projects (including a Portuguese quinta) make him an ideal voice for premium home products.</p>
+      </div>
+
+      <div class="influencer-card">
+        <div class="inf-header">
+          <div class="inf-avatar">C</div>
+          <div>
+            <div class="inf-name">Caetana Botelho Afonso</div>
+            <div class="inf-handle">@caetanabotelho · Portugal</div>
+          </div>
+        </div>
+        <span class="inf-tag">Fashion &amp; Home · Lisbon</span>
+        <div class="inf-meta">
+          <div class="inf-stat"><strong>70K+</strong>Followers</div>
+          <div class="inf-stat"><strong>Copenhagen FW</strong></div>
+        </div>
+        <p class="inf-desc">A Lisbon-based fashion and lifestyle creator whose home décor content and event coverage attract an aspirational audience with genuine purchasing power.</p>
+      </div>
+
+      <div class="influencer-card">
+        <div class="inf-header">
+          <div class="inf-avatar">O</div>
+          <div>
+            <div class="inf-name">Ona Gonfaus</div>
+            <div class="inf-handle">@onagonfaus · Spain</div>
+          </div>
+        </div>
+        <span class="inf-tag">Lifestyle · Madrid/Barcelona</span>
+        <div class="inf-meta">
+          <div class="inf-stat"><strong>500K+</strong>Followers</div>
+          <div class="inf-stat"><strong>High Eng.</strong>Rate</div>
+        </div>
+        <p class="inf-desc">A vibrant lifestyle creator between Madrid and Barcelona with highly relatable content around personal growth, home, and wellbeing — exactly the Emma audience.</p>
+      </div>
+
+      <div class="influencer-card">
+        <div class="inf-header">
+          <div class="inf-avatar">F</div>
+          <div>
+            <div class="inf-name">Francisco Faria</div>
+            <div class="inf-handle">@franciscofaria · Portugal</div>
+          </div>
+        </div>
+        <span class="inf-tag">Fashion &amp; Lifestyle · Lisbon/Madrid</span>
+        <div class="inf-meta">
+          <div class="inf-stat"><strong>100K+</strong>Followers</div>
+          <div class="inf-stat"><strong>Burberry · Gucci</strong></div>
+        </div>
+        <p class="inf-desc">Founder of Hurricane Lab &amp; Blue Avenue, working with top fashion houses. Francisco's premium lifestyle positioning translates beautifully to aspirational sleep content.</p>
+      </div>
+
+      <div class="influencer-card">
+        <div class="inf-header">
+          <div class="inf-avatar">D</div>
+          <div>
+            <div class="inf-name">Danielle Peazer</div>
+            <div class="inf-handle">@daniellepeazer · Spain</div>
+          </div>
+        </div>
+        <span class="inf-tag">Wellness &amp; Beauty · Spain</span>
+        <div class="inf-meta">
+          <div class="inf-stat"><strong>900K+</strong>Followers</div>
+          <div class="inf-stat"><strong>"Pause" Brand</strong></div>
+        </div>
+        <p class="inf-desc">Wellness, beauty, fitness and fashion — Danielle's "Pause by Danielle Peazer" brand is built around feeling good, resting well, and living intentionally. Sleep is her thing.</p>
+      </div>
+
+      <div class="influencer-card">
+        <div class="inf-header">
+          <div class="inf-avatar">R</div>
+          <div>
+            <div class="inf-name">Rafaela &amp; Franck</div>
+            <div class="inf-handle">@rafaela.franck · Portugal</div>
+          </div>
+        </div>
+        <span class="inf-tag">Travel &amp; Lifestyle · Lisbon</span>
+        <div class="inf-meta">
+          <div class="inf-stat"><strong>120K+</strong>Followers</div>
+          <div class="inf-stat"><strong>High Eng.</strong>Rate</div>
+        </div>
+        <p class="inf-desc">A duo focused on lifestyle, dining, and travel across Portugal and Europe. Their highly interactive audience is exactly the kind of community that responds to honest product recommendations.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how" id="how">
+  <div class="section-inner">
+    <p class="section-label">The process</p>
+    <h2 class="section-title">Simple. Fast. Rewarding.</h2>
+    <p class="section-sub">From application to your first commission cheque — here's how the partnership works.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h4>Apply</h4>
+        <p>Fill in the quick form below. Tell us about your audience, platforms, and why you love great sleep.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h4>We review</h4>
+        <p>Our partnerships team reviews your application within 3–5 business days. Expect a personal reply — no bots.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h4>Get your Emma</h4>
+        <p>Once approved, we ship your Emma products. Try them, love them, then share your honest experience.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <h4>Earn &amp; grow</h4>
+        <p>Go live with your unique link. Track commissions in real time and watch your earnings grow with every post.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIAL -->
+<div class="testimonial">
+  <div class="testimonial-inner">
+    <blockquote>
+      "Working with Emma has been one of the most authentic brand partnerships I've had. They let me be honest about my experience — and my audience could tell. That trust converts."
+    </blockquote>
+    <cite>— Emma Creator Partner, Spain</cite>
+  </div>
+</div>
+
+<!-- APPLY -->
+<section class="cta-section" id="apply">
+  <h2>Ready to sleep better — and earn for it?</h2>
+  <p>Tell us a bit about yourself and we'll get back to you within 3–5 days.</p>
+  <div class="form-wrap">
+    <form onsubmit="handleSubmit(event)">
+      <div class="form-row">
+        <div class="form-group">
+          <label>First name</label>
+          <input type="text" placeholder="María" required />
+        </div>
+        <div class="form-group">
+          <label>Last name</label>
+          <input type="text" placeholder="García" required />
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Email address</label>
+        <input type="email" placeholder="maria@example.com" required />
+      </div>
+      <div class="form-group">
+        <label>Country</label>
+        <select required>
+          <option value="" disabled selected>Select your country</option>
+          <option value="es">🇪🇸 Spain</option>
+          <option value="pt">🇵🇹 Portugal</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Your main platform &amp; handle (e.g. @handle on Instagram)</label>
+        <input type="text" placeholder="@yourusername on Instagram" required />
+      </div>
+      <div class="form-group">
+        <label>Approximate total followers across all platforms</label>
+        <select required>
+          <option value="" disabled selected>Select range</option>
+          <option value="micro">5K – 50K (Micro)</option>
+          <option value="mid">50K – 250K (Mid-tier)</option>
+          <option value="macro">250K – 1M (Macro)</option>
+          <option value="mega">1M+ (Mega)</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Tell us about your audience &amp; content style (optional)</label>
+        <textarea rows="3" placeholder="e.g. Spanish women 25–40, home décor and wellness content..."></textarea>
+      </div>
+      <button type="submit" class="form-submit">Send my application →</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Emma · Creators</div>
+  <p>© 2025 Emma Sleep. All rights reserved. · <a href="https://emma-sleep.com" style="color:rgba(255,255,255,0.4)">emma-sleep.com</a></p>
+</footer>
+
+<script>
+  function handleSubmit(e) {
+    e.preventDefault();
+    const btn = e.target.querySelector('.form-submit');
+    btn.textContent = '✓ Application sent! We\'ll be in touch soon.';
+    btn.style.background = '#4ade80';
+    btn.style.color = '#14532d';
+    btn.disabled = true;
+  }
+</script>
+
+</body>
+</html>
